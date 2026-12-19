@@ -13,7 +13,7 @@ Last verified on **December 17, 2026**. Torch replay job `26977104` completed wi
 
 ## 1. Model inventory
 
-All paths below are relative to `/scratch/at7382/roomrunner_latency/`. The [model registry](https://github.com/ahmadssadiq/ROB-6003-Team1/blob/c1ad5da47d8f2e9c64a7672d3070986e651655f9/experiments/pi05_latency/models.py) pins exact steps.
+All paths below are relative to `/scratch/at7382/roomrunner_latency/`. The [model registry](https://github.com/adityamourya6/SO101-VLA-Stacking/blob/986891454c72ec360f18de1356ce499786799a32/models.py) pins exact steps.
 
 | Menu | CLI ID | Model | Checkpoint directory |
 | --- | --- | --- | --- |
@@ -77,8 +77,8 @@ Confirm the allocation name, an empty queue and the messages `Queue empty` and `
 Use a regular interactive terminal. For a fresh checkout with Python 3.12, Git, OpenSSH and venv installed, run
 
 ```bash
-git clone --branch mourya/pi05-latency https://github.com/ahmadssadiq/ROB-6003-Team1.git
-cd ROB-6003-Team1/experiments/pi05_latency
+git clone --branch main https://github.com/adityamourya6/SO101-VLA-Stacking.git
+cd SO101-VLA-Stacking
 git rev-parse HEAD
 python3.12 -m venv ~/.venvs/stack35
 source ~/.venvs/stack35/bin/activate
@@ -89,7 +89,7 @@ python ubuntu35.py --help
 export NETID=at7382
 ```
 
-For an existing checkout, inspect `git status -sb` first. Preserve local edits. On a clean checkout use `git switch mourya/pi05-latency` and `git pull --ff-only`. Re-enter `experiments/pi05_latency`, activate the environment and set NETID in each new terminal. The [tested code revision](https://github.com/ahmadssadiq/ROB-6003-Team1/tree/c1ad5da47d8f2e9c64a7672d3070986e651655f9/experiments/pi05_latency) is `c1ad5da47d8f2e9c64a7672d3070986e651655f9`. Review differences if the branch has advanced.
+For an existing checkout, inspect `git status -sb` first. Preserve local edits. On a clean checkout use `git switch main` and `git pull --ff-only`. Return to the repository root, activate the environment and set NETID in each new terminal. The [tested code revision](https://github.com/adityamourya6/SO101-VLA-Stacking/tree/986891454c72ec360f18de1356ce499786799a32) is `986891454c72ec360f18de1356ce499786799a32`. Review differences if the branch has advanced.
 
 The server was already deployed for the owner. **Skip sync** when the deployed version matches. If updating the deployment is authorized, first check the queue and back up any remote edits. From Ubuntu run `bash sync_vla.sh "$NETID"`. This overwrites selected code in `vla/` before checking the queue. It does not install environments, transfer models or submit a GPU job.
 
@@ -200,4 +200,4 @@ Record the job ID while active. After `q` or a disconnect, verify that the job h
 - The client rejects stale camera frames over 100 ms, pending replies over 800 ms during control, expired plans and invalid output. These checks cannot guarantee physical safety.
 - For comparisons record model ID, task, trial number, mode, steady-state server and capture-to-control timings, grasp, placement, completion and any intervention. Only mark task success after observing the physical result.
 
-[Repository deployment guide](https://github.com/ahmadssadiq/ROB-6003-Team1/blob/c1ad5da47d8f2e9c64a7672d3070986e651655f9/experiments/pi05_latency/DEPLOY.md) · [NYU project access documentation](https://services.rt.nyu.edu/docs/hpc/getting_started/Slurm_Accounts/hpc_project_management_portal/)
+[Repository deployment guide](https://github.com/adityamourya6/SO101-VLA-Stacking/blob/986891454c72ec360f18de1356ce499786799a32/DEPLOY.md) · [NYU project access documentation](https://services.rt.nyu.edu/docs/hpc/getting_started/Slurm_Accounts/hpc_project_management_portal/)

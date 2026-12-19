@@ -7,8 +7,8 @@ Use the Ubuntu machine connected to the follower. The client sends two JPEGs, si
 Use Python 3.12 or 3.13. Start in a fresh directory or switch an existing clean clone to this branch.
 
 ```bash
-git clone --branch mourya/pi05-latency https://github.com/ahmadssadiq/ROB-6003-Team1.git
-cd ROB-6003-Team1/experiments/pi05_latency
+git clone --branch main https://github.com/adityamourya6/SO101-VLA-Stacking.git
+cd SO101-VLA-Stacking
 python3.12 -m venv ~/.venvs/stack35
 source ~/.venvs/stack35/bin/activate
 python -m pip install 'lerobot[feetech]==0.7.1' av duckdb
@@ -22,7 +22,7 @@ Both SSH commands require a previously verified host key. On a new machine use t
 
 ## Switch checkpoints in one GPU job
 
-For an existing Ubuntu checkout, run `git switch mourya/pi05-latency` and `git pull --ff-only` first. Use the commands below from experiments/pi05_latency with the virtual environment active. If Torch has already been synced for this version, skip the sync step. Keep the device config outside Git.
+For an existing Ubuntu checkout, run `git switch main` and `git pull --ff-only` first. Use the commands below from the repository root with the virtual environment active. If Torch has already been synced for this version, skip the sync step. Keep the device config outside Git.
 
 | Menu | --model | Run | Step |
 | --- | --- | --- | --- |

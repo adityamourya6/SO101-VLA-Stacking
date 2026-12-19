@@ -1,4 +1,23 @@
-# SO-101 remote latency check
+# SO-101 cube stacking with SmolVLA and π0.5
+
+This project compares two vision-language-action policies on a physical SO-101 arm. It covers fine-tuning on 100 demonstrations, offline evaluation, remote inference on NYU Torch and supervised robot trials.
+
+[IEEE report (PDF)](report/SO101_IEEE_Report.pdf) · [Stacking demonstration (MP4)](https://github.com/adityamourya6/SO101-VLA-Stacking/raw/refs/heads/main/report/SO101_Stacking_Trials_Studio.mp4) · [Editable report](report/SO101_IEEE_Report.docx)
+
+## Physical results
+
+| Policy | Complete | Disturbed on return | Failed to stack |
+| --- | ---: | ---: | ---: |
+| SmolVLA | 10/20 | 5/20 | 5/20 |
+| π0.5 | 15/20 | 3/20 | 2/20 |
+
+The table summarizes 40 operator-scored attempts. The video shows five selected successful placements. The separate [timing logs](results-live/) cover three full runs and were used for latency measurements.
+
+## Getting started
+
+Use [DEPLOY.md](DEPLOY.md) for the Ubuntu client and model switcher. The [Torch handoff](SO101_Torch_Codex_Handoff.md) covers access, checkpoint locations and hardware-free testing. Raw demonstrations, compute environments and trained model weights remain outside Git.
+
+## SO-101 remote latency check
 
 For the 35k checkpoint on Ubuntu and SmolVLA fine-tuning, follow [the deployment guide](DEPLOY.md).
 

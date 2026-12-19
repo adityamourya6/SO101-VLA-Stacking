@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+roomrunner_stack/
+runs/
+weights/
+cache/
+*.safetensors
+*.pt
+stack35.json
